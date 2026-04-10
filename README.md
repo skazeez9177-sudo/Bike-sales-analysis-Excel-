@@ -11,10 +11,8 @@ Key skills demonstrated:
 
 ---
 
-## 📊 Dashboard View
-![Bike Sales Dashboard](<img width="1603" height="713" alt="Screenshot 2026-04-10 140738" src="https://github.com/user-attachments/assets/0938b008-c7c5-41e7-839c-b86fff632d17" />
-)  
-  
+## 📊 Dashboard
+<a href="https://github.com/skazeez9177-sudo/Bike-sales-analysis-Excel-/blob/main/Screenshot%202026-04-10%20140738.png">View Dashboard <a/>
 
 Features:
 - Filters for **Education, Region, Gender, and Marital Status**  
@@ -32,6 +30,8 @@ The dataset includes:
 - **Purchase Behavior:** Whether the customer bought a bike  
 
 ---
+
+<img width="1603" height="713" alt="Screenshot 2026-04-10 140738" src="https://github.com/user-attachments/assets/5a9b61d0-776e-4870-912e-ec1361b2564b" />
 
 ## 🔎 Key Insights
 - **Income Effect:** Higher-income customers are more likely to purchase bikes.  
